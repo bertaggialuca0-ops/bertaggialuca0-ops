@@ -1,16 +1,22 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner-libro.png" alt="La macchina che prevede, saggio di Luca Bertaggia" width="100%">
+</p>
 
-<!--
-**bertaggialuca0-ops/bertaggialuca0-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ciao, sono Luca 👋
+### Scrivo di intelligenza artificiale per chi vuole capirla davvero
 
-Here are some ideas to get you started:
+📖 **La macchina che prevede**
+*Saggio sull'intelligenza artificiale, l'apprendimento per rinforzo e la responsabilità decisionale.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Una macchina che impara dai propri errori è un'idea semplice.
+> Quello che ne segue, per chi decide e per chi subisce la decisione, non lo è affatto.
+
+## 🧭 Di cosa parla
+
+- 🤖 come impara una macchina quando non ha un maestro
+- 🎯 perché prevedere non basta, e dove finisce la responsabilità di chi la usa
+- 🧪 storie, esperimenti e casi concreti, senza formule inutili
+
+## 🚧 Stato del lavoro
+
+✍️ Scrittura in corso · 🖨️ Stampa prevista con Amazon KDP
